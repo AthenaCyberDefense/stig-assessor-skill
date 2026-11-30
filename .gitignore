@@ -1,0 +1,26 @@
+# Build output
+dist/
+*.zip
+
+# Secrets and local credentials - never commit
+.env
+.env.*
+!.env.example
+.mcp.json
+token.txt
+*.token
+secrets.json
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+.npmrc
+.netrc
+
+# Editor and OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
